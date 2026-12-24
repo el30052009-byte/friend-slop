@@ -6,6 +6,15 @@ An online party game for 2 to 8 friends, for Windows computers.
 
 You only download it once. After that, the game gets new versions by itself when you open it.
 
+## What's in it
+
+- 24 minigames, picked at random, with three different maps each
+- Races on foot and in trolleys
+- Fights with powers you collect and combine
+- Games where everyone works together, and games where one player is against all the others
+- A secret mission for every player
+- 12 characters to dress up, and a lobby full of toys for while you wait
+
 ## Start it the first time
 
 1. Right-click the downloaded `FriendSlop.zip`, pick **Extract All**, and press **Extract**. Don't start the game from inside the zip.
